@@ -9,4 +9,4 @@ import os
 os.environ['TF_CPP_MIN_LOG_LEVEL'] = '2'
 ```
 
-Fixed `Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX` issue
+Fixed `Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2` error
