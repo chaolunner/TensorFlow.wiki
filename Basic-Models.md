@@ -1,6 +1,11 @@
 [Mean squared error](https://en.wikipedia.org/wiki/Mean_squared_error) and Linear Regression
 ---
-([code](https://github.com/chaolunner/TensorFlow/blob/master/examples/linear_regression.py)) - Implement a Linear Regression with TensorFlow.
+
+- **Source codes**
+
+  **Linear Regression** ([code](https://github.com/chaolunner/TensorFlow/blob/master/examples/linear_regression.py)) - Implement a Linear Regression with TensorFlow.
+
+  **Linear Regression (eager api)** ([code](https://github.com/chaolunner/TensorFlow/blob/master/examples/linear_regression_eager_api.py)) - Implement a Linear Regression using TensorFlow's Eager API.
 
 - **Get a feel for the idea**
 
