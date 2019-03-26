@@ -50,3 +50,10 @@
   [[https://github.com/chaolunner/TensorFlow/wiki/images/linear-regression-train-plot.png]]
 
   [[https://github.com/chaolunner/TensorFlow/wiki/images/linear-regression-test-plot.png]]
+
+Linear Regression | Logistic Regression | Softmax Regression
+---
+
+- **Logistic Regression** is specifically for two-dimensional problems, while **Softmax Regression** is for multiple-dimensional problems. From this point of view, we can also understand that **Logistic Regression** is a special case of **Softmax Regression**.
+
+- **Logistic Regression** actually has a lot in common with **Multiple Linear Regression**. The biggest difference is that their dependent **Variables** are different, and the others are almost the same.
